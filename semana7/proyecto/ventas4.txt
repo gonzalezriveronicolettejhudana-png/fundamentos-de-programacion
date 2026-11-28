@@ -1,0 +1,5 @@
+=== PANADERÍA LECAROZ | Fecha: 14/09/2026 ===
+[14/09/2026] ventas del día 14/09/2026
+[14/09/2026] VENTA -> Concha: 9 x $15.00 = $135.00 | Bolillo: 76 x $4.00 = $304.00 | Dona: 34 x $18.00 = $612.00 | Oreja: 12 x $16.00 = $192.00 | Rebanada de pastel: 5 x $45.00 = $225.00 | TOTAL: $1468.00
+[14/09/2026] VENTA -> Concha: 4 x $15.00 = $60.00 | Bolillo: 5 x $4.00 = $20.00 | Dona: 6 x $18.00 = $108.00 | Oreja: 8 x $16.00 = $128.00 | Rebanada de pastel: 2 x $45.00 = $90.00 | TOTAL: $406.00
+[14/09/2026] VENTA -> Concha: 2 x $15.00 = $30.00 | Bolillo: 3 x $4.00 = $12.00 | Dona: 12 x $18.00 = $216.00 | Oreja: 4 x $16.00 = $64.00 | Rebanada de pastel: 5 x $45.00 = $225.00 | TOTAL: $547.00
